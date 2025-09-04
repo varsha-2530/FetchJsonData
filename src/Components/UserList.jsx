@@ -101,8 +101,8 @@ const UserList = () => {
           {user.map((users) => {
             return (
               <li key={users.id}>
-                {users.name}
-                {users.email}
+                {users.name} - {users.email}
+                
               </li>
             );
           }) }
